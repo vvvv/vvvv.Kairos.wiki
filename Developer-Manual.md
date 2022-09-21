@@ -32,7 +32,7 @@ If it's a development specific discussion you are after, then you can find us [h
 
 ## General workflow
 
-In general, for Kairos we are using the [git-flow workflow](https://nvie.com/posts/a-successful-git-branching-model/). 
+In general, for Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow. 
 
 But before we dive into that, let us go over the basics of working with git in a quick and dirty summary.
 
@@ -65,16 +65,30 @@ Giving your commits meaningful and descriptive commit messages is crucial in a h
 
 One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "Finished the day", "What was I doing?" or "Fixed A, Renamed class X to Y, improved stability and refactored project Z", you will find things are not as enjoyable and easy as they could.
 
-In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important.
+In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important. If you need to express more complex ideas, use a header line of 50 characters or less and then a body paragraph with the details.
 
-A more in-depth discussion on git commit message best practices can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
+A more in-depth discussion on git commit message best practices (with great examples) can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
 
 #### Try to keep it stable!
 
+As you add changes to the project, keep in mind that others will be affected by what you change. If you are working in your own feature branch it doesn't matter if you push a commit that leaves the system in a broken or unstable state. However, if you are merging your changes into a branch that others use regularly (like the `develop` branch), it is highly recommended to make sure everything is working and as stable as possible before pushing such changes.
 
+Give yourself some time to verify that not only your own logic is working, but also try to test parts of the system that depend on the modules/files you have changed. You'd be surprised as to how often something you may consider to be totally unrelated can break because of a seemingly isolated change somewhere else on a system.
+
+Lastly, if there are suits of tests available, make sure you run them (yes, all of them!) before merging your work into a common branch. It can't hurt and can potentially save you a lot of stress and embarrassment, not to mention the frustration of your other team members.
 
 ### Keeping things synchronized
-#### Pull often
+
+One of the worse feelings in a git workflow comes when you have finished all your changes, stabilized them, and are ready to push them to the main repo only to find out that someone else was changing the same files and you now have merge conflicts.
+
+While this can sometimes be unavoidable, staying in sync with the repository's remote can help alleviate this by preventing you from drifting too far from the baseline, and in cases where conflicts will come, it at least gives you a chance to know about them early on rather than later, when it is usually more painful to deal with them.
+
+For this reason, a frequent synchronization practice is recommended. This can be achieved with a combination of regular `pull`s and `fetch`es, which will allow you to keep closer track of what parts of the system are changing, who is working on them, and how that may affect your current work.
+
+In general, `git fetch` is a "safer" action since it will have no direct effect on your local codebase. git pull on the other hand will do a `fetch` and a `merge`, which may result in unwanted changes to your local codebase and potential conflicts.
+
+A good explanation of the differences between git pull and git fetch, when to use them and how they work can be found [here](https://www.gitkraken.com/learn/git/problems/git-pull-vs-fetch).
+
 ### Stash is your friend
 
 ## Git Branching strategy
