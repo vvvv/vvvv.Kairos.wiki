@@ -10,13 +10,23 @@ For the rest of this guide, it is assumed you have already installed and configu
 
 * [Git for Windows](https://git-scm.com/download/win)
 * [Git Extensions](http://gitextensions.github.io/)
-* [P4 Merge](https://www.perforce.com/downloads/visual-merge-tool) (or take your pick from one of the [following tools](https://www.devopsschool.com/blog/list-of-top-git-diff-and-merge-gui-based-tools/))
+* [P4 Merge](https://www.perforce.com/downloads/visual-merge-tool) (or take your pick from one of the [following diff tools](https://www.devopsschool.com/blog/list-of-top-git-diff-and-merge-gui-based-tools/))
 * [MergeVLDocs](https://github.com/vvvv/MergeVLDocs)
 
 You will also need a working [github](https://github.com/) account if you want to push your own changes and improvements to the repository.
 
 # Working together
 As in any community-driven project, making sure everyone is aware of how to work together in a clear and consistent fashion is key. The following is a summary of the core concepts and workflows that are used by the Kairos dev team.
+
+## Communication channels
+
+When in doubt, reach out!
+
+We have a dedicated [Kairos space](https://app.element.io/?updated=1.11.0#/room/#vvvv:matrix.org) in [Element](https://element.io/) with several purpose specific rooms.
+
+If it's a development specific discussion you are after, then you can find us [here](https://app.element.io/?updated=1.11.0#/room/!pabqkSLVZQDvIMhjWZ:matrix.org).
+
+**Remember:** There are no stupid questions, and it's always best to double check with the team than to assume or re-invent the wheel.
 
 ## General workflow
 ### Cloning the repo
