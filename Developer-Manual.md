@@ -101,20 +101,22 @@ A more in-depth explanation of git stash and how to use it can be found [here](h
 
 ## Git Branching strategy
 
-In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy which we will dive into in the sections below.
+In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy. 
+
+We will dive into the details in the sections below.
 
 ### Main branch
 
 The `main` branch is where the stabilized, tested and reviewed version of the codebase lives. 
 
-This branch should ideally not be modified directly by any of the developers and is used to generate releases.
+This branch should ideally not be modified directly by any of the developers and is used almost exclusively to generate releases.
 
 As a general rule, the `main` branch should remain stable throughout the whole development process.
 
 If you are doing things right, chances are high you will never need to think about `main`, and if you _are_ working on `main`, chances are high you are in the wrong place.
 
 A few more technical details about the main branch:
-* `develop` branches off of main
+* `develop` branches off of `main`
 * Only `develop`, `release` and `hot-fix` branches are merged back into `main` (to be confirmed)
 * `release` branches branch off of `main`
 
