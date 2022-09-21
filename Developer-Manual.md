@@ -65,7 +65,9 @@ Giving your commits meaningful and descriptive commit messages is crucial in a h
 
 One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "_Finished the day_", "_What was I doing?_" or "_Fixed A, Renamed class X to Y, improved stability and refactored project Z_", you will find things are not as enjoyable and easy as they could.
 
-In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important. If you need to express more complex ideas, use a header line of 50 characters or less and then a body paragraph with the details.
+In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important. 
+
+If you need to express more complex ideas, use a header line of 50 characters or less and then a body paragraph with the details.
 
 A more in-depth discussion on git commit message best practices (with great examples) can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
 
@@ -81,11 +83,11 @@ Lastly, if there are suits of tests available, make sure you run them (yes, all 
 
 One of the worse feelings in a git workflow comes when you have finished all your changes, stabilized them, and are ready to push them to the main repo only to find out that someone else was changing the same files and you now have merge conflicts.
 
-While this can sometimes be unavoidable, staying in sync with the repository's remote can help alleviate this by preventing you from drifting too far from the baseline, and in cases where conflicts will come, it at least gives you a chance to know about them early on rather than later, when it is usually more painful to deal with them.
+While this can sometimes be unavoidable, staying in sync with the repository's remote can help alleviate this by preventing you from drifting too far from the baseline, and in cases where conflicts come, it at least gives you a chance to know about them early on rather than later, when it is usually more painful to deal with them.
 
 For this reason, a frequent synchronization practice is recommended. This can be achieved with a combination of regular `pull`s and `fetch`es, which will allow you to keep closer track of what parts of the system are changing, who is working on them, and how that may affect your current work.
 
-In general, `git fetch` is a "safer" action since it will have no direct effect on your local codebase. git pull on the other hand will do a `fetch` and a `merge`, which may result in unwanted changes to your local codebase and potential conflicts.
+In general, `git fetch` is a "safer" action since it will have no direct effect on your local codebase. `git pull` on the other hand will do a `fetch` and a `merge`, which may result in unwanted changes to your local codebase and potential conflicts.
 
 A good explanation of the differences between git pull and git fetch, when to use them and how they work can be found [here](https://www.gitkraken.com/learn/git/problems/git-pull-vs-fetch).
 
@@ -93,9 +95,9 @@ A good explanation of the differences between git pull and git fetch, when to us
 
 When in doubt, stash it! 
 
-When you have local changes that you are not ready to commit, but that you don't want to lose while doing a pull, merge or other potentially dangerous operations, remember that you can always `stash` your uncommitted changes. This will store them safely, allowing you to carry on with the tasks at hand, and also later to easily recover them from your stash and merge them back into your local working copy.
+When you have local changes that you are not ready to commit, but that you don't want to lose while doing a `pull`, `merge` or other potentially dangerous operations, remember that you can always `stash` your uncommitted changes. This will store your changes safely, allowing you to carry on with the tasks at hand, and also later to easily recover them from your stash and merge them back into your local working copy.
 
-A more in-depth explanation of git stash and how to use if can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
+A more in-depth explanation of git stash and how to use it can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
 
 ## Git Branching strategy
 ### Main branch
