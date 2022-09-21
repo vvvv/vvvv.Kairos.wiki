@@ -107,7 +107,6 @@ A more in-depth explanation of git stash and how to use it can be found [here](h
 ### Examples
 ### git-flow command cheat sheet
 ### Using git-flow UI in Git-Extensions
-### Further reading
 
 # Releases
 
@@ -115,8 +114,6 @@ A more in-depth explanation of git stash and how to use it can be found [here](h
 ## Release vs Pre-release
 ## Versioning nomenclature
 ## Generating nugets
-## Further reading
 
 # Devops
 ## git actions
-## Further reading
