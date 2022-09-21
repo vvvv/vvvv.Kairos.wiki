@@ -24,11 +24,11 @@ As in any community-driven project, making sure everyone is aware of how to work
 
 When in doubt, reach out!
 
-We have a dedicated [Kairos space](https://app.element.io/?updated=1.11.0#/room/#vvvv:matrix.org) in [Element](https://element.io/) with several purpose specific rooms.
+We have a dedicated [Kairos space](https://app.element.io/?updated=1.11.0#/room/#vvvv:matrix.org) in [Element](https://element.io/) with several purpose-specific rooms.
 
 If it's a development specific discussion you are after, then you can find us [here](https://app.element.io/?updated=1.11.0#/room/!pabqkSLVZQDvIMhjWZ:matrix.org).
 
-**Remember:** There are no stupid questions, and it's always best to double check with the team than to assume or re-invent the wheel.
+**Remember:** There are no stupid questions, and it's always best to double-check with the team than to assume something or re-invent the wheel.
 
 ## General workflow
 
@@ -53,17 +53,26 @@ For now, we will assume you are familiar with the basics of git and can find you
 
 #### Atomic commits
 
-When committing your changes, try to group your changes in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit. 
+When committing your changes, try to group your changes in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit.
 
 For example, if you have made several changes locally, and some of them are related to a bug fix, but others are adding a new feature, then you should split the changes into at least two separate commits.
 
-As a rule of thumb, if your commit message is using the word "and" there is a good chance you would be better off splitting it int two ore more commits.
+As a rule of thumb, if your commit message is using the word "and" there is a good chance you would be better off splitting it into two or more commits.
 
 #### Meaningful git commit messages
 
 Giving your commits meaningful and descriptive commit messages is crucial in a healthy git workflow. 
 
+One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "Finished the day", "What was I doing?" or "Fixed A, Renamed class X to Y, improved stability and refactored project Z", you will find things are not as enjoyable and easy as they could.
+
+In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important.
+
+A more in-depth discussion on git commit message best practices can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
+
 #### Try to keep it stable!
+
+
+
 ### Keeping things synchronized
 #### Pull often
 ### Stash is your friend
