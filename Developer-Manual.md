@@ -63,7 +63,7 @@ As a rule of thumb, if your commit message is using the word "and" there is a go
 
 Giving your commits meaningful and descriptive commit messages is crucial in a healthy git workflow. 
 
-One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "Finished the day", "What was I doing?" or "Fixed A, Renamed class X to Y, improved stability and refactored project Z", you will find things are not as enjoyable and easy as they could.
+One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "_Finished the day_", "_What was I doing?_" or "_Fixed A, Renamed class X to Y, improved stability and refactored project Z_", you will find things are not as enjoyable and easy as they could.
 
 In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important. If you need to express more complex ideas, use a header line of 50 characters or less and then a body paragraph with the details.
 
@@ -93,7 +93,9 @@ A good explanation of the differences between git pull and git fetch, when to us
 
 When in doubt, stash it! 
 
-When you have local changes that you are not ready to commit, but that you don't want to lose while doing a pull, merge
+When you have local changes that you are not ready to commit, but that you don't want to lose while doing a pull, merge or other potentially dangerous operations, remember that you can always `stash` your uncommitted changes. This will store them safely, allowing you to carry on with the tasks at hand, and also later to easily recover them from your stash and merge them back into your local working copy.
+
+A more in-depth explanation of git stash and how to use if can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
 
 ## Git Branching strategy
 ### Main branch
