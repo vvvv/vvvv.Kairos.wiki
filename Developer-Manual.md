@@ -91,6 +91,10 @@ A good explanation of the differences between git pull and git fetch, when to us
 
 ### Stash is your friend
 
+When in doubt, stash it! 
+
+When you have local changes that you are not ready to commit, but that you don't want to lose while doing a pull, merge
+
 ## Git Branching strategy
 ### Main branch
 ### Develop branch
