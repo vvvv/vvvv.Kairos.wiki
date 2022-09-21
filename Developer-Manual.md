@@ -15,6 +15,7 @@ For the rest of this guide, it is assumed you have already installed and configu
 
 You will also need a working [github](https://github.com/) account if you want to push your own changes and improvements to the repository.
 
+Lastly, a working account on [Element](https://element.io/) will allow you to communicate with the team more efficiently. (See [Communication channels](#communication-channels))
 # Working together
 As in any community-driven project, making sure everyone is aware of how to work together in a clear and consistent fashion is key. The following is a summary of the core concepts and workflows that are used by the Kairos dev team.
 
