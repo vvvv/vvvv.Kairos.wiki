@@ -1,7 +1,8 @@
 # Tools
-* Git extensions
-* P4 Merge
-* Gamma merge tool
+* [Git for Windows](https://git-scm.com/download/win)
+* [Git Extensions](http://gitextensions.github.io/)
+* [P4 Merge](https://www.perforce.com/downloads/visual-merge-tool) (or take your pick from one of the [following tools](https://www.devopsschool.com/blog/list-of-top-git-diff-and-merge-gui-based-tools/))
+* [MergeVLDocs](https://github.com/vvvv/MergeVLDocs)
 # Working together
 ## General workflow
 ### Cloning the repo
