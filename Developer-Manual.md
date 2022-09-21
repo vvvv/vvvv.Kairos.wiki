@@ -126,7 +126,7 @@ The `develop` branch serves as the basis for all developer work. While the gener
 
 The general idea is that the last known, unreleased merged state of the codebase lives in `develop`, and that all developers begin working on new features, bug fixes and related tasks using `develop` as the starting point. 
 
-Whenever a feature or bug-fix is finished, the changes can be merged back from their special use branches into `develop`, leaving the changes ready to be picked up by other members of the team, for example pulling and merging the changes to their own feature branches.
+Whenever a feature or bug-fix is finished, the changes can be merged back from their special use branches into `develop`, leaving the changes ready to be picked up by other members of the team, for example pulling and merging the changes to their own `feature branches`.
 
 Given the fact that `develop` is the common source of truth, it is important to attempt to keep it as stable as possible, as a broken `develop` branch can potentially block everyone's work if not dealt with promptly.
 
@@ -146,6 +146,9 @@ A few more technical details about the `develop` branch:
 ## Release strategy
 ## Release vs Pre-release
 ## Versioning nomenclature
+
+For an in-depth explanation of this versioning scheme head [here](https://semver.org/).
+
 ## Generating nugets
 
 # Devops
