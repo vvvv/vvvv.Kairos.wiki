@@ -15,7 +15,8 @@ For the rest of this guide, it is assumed you have already installed and configu
 
 You will also need a working [github](https://github.com/) account if you want to push your own changes and improvements to the repository.
 
-Lastly, a working account on [Element](https://element.io/) will allow you to communicate with the team more efficiently. (See [Communication channels](#communication-channels))
+Lastly, a working account on [Element](https://element.io/) will allow you to communicate with the team more efficiently (See [Communication channels](#communication-channels)).
+
 # Working together
 As in any community-driven project, making sure everyone is aware of how to work together in a clear and consistent fashion is key. The following is a summary of the core concepts and workflows that are used by the Kairos dev team.
 
@@ -30,10 +31,38 @@ If it's a development specific discussion you are after, then you can find us [h
 **Remember:** There are no stupid questions, and it's always best to double check with the team than to assume or re-invent the wheel.
 
 ## General workflow
-### Cloning the repo
-### Adding changes
+
+In general, for Kairos we are using the [git-flow workflow](https://nvie.com/posts/a-successful-git-branching-model/). 
+
+But before we dive into that, let us go over the basics of working with git in a quick and dirty summary.
+
+When working with git you would normally go through a process like this:
+
+1. Clone the Kairos repository to your local drive
+2. Checkout or create the branch you want to add changes in
+3. Apply your changes locally
+4. Verify everything still works
+5. Commit your changes to your local repository
+6. Iterate (repeat steps 3 to 5 for every additional change you want to make)
+7. Push your committed changes to the remote repository
+8. When satisfied with your work, merge your branch back into a more general branch (more details on this in [Git branching strategy](#git-branching-strategy))
+
+Of course, this is an oversimplified summary of how things usually go with git. You can educate yourself on the basis of git with a multitude of resources online (just search git beginner tutorial and click on what calls your attention).
+
+For now, we will assume you are familiar with the basics of git and can find your way around Git Extensions.  In the upcoming sections, we will cover specific core concepts and practices that are sometimes overlooked in a general git workflow, setting the basis for healthier and less-painful collaboration.
+
 #### Atomic commits
+
+When committing your changes, try to group your changes in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit. 
+
+For example, if you have made several changes locally, and some of them are related to a bug fix, but others are adding a new feature, then you should split the changes into at least two separate commits.
+
+As a rule of thumb, if your commit message is using the word "and" there is a good chance you would be better off splitting it int two ore more commits.
+
 #### Meaningful git commit messages
+
+Giving your commits meaningful and descriptive commit messages is crucial in a healthy git workflow. 
+
 #### Try to keep it stable!
 ### Keeping things synchronized
 #### Pull often
