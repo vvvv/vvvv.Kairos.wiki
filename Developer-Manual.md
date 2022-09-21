@@ -15,6 +15,7 @@
 ### Release branches
 ### Examples
 ### git-flow command cheat sheet
+### Using git-flow UI in Git-Extensions
 ### Further reading
 # Releases
 ## Release strategy
