@@ -117,8 +117,8 @@ If you are doing things right, chances are high you will never need to think abo
 
 A few more technical details about the `main` branch:
 * `develop` branches off of `main`
-* `release` branches branch off of `main`
-* Only `develop`, `release` and `hot-fix` branches are merged back into `main` (to be confirmed)
+* `hotfix branches` branch off of `main`
+* Only `develop`, and `hot-fix` branches are merged back into `main`
 
 ### Develop branch
 
@@ -132,6 +132,7 @@ Given the fact that `develop` is the common source of truth, it is important to 
 
 A few more technical details about the `develop` branch:
 * All `feature branches` branch off of `develop`
+* All `release branches` branch off of `develop`
 * `feature branches` can benefit from pulling changes made to `develop` after the `feature branch` was created
 * When the features that are going into a release are finished and stabilized, `develop` should be merged back into `main` (this will likely be handled by a team member in charge of releases)
 
