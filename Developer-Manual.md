@@ -158,7 +158,7 @@ A `release` branch is a very purpose-specific type of branch used exclusively to
 
 Chances are high that as a developer you will never have to deal with these branches, but if you are really interested, a `release` branch is always branched off of `develop`, and should contain only minimal commits dealing specifically with version number updates, changelog updates and potentially documentation updates that reflect how this new release differs from the previous one. In rare cases, last-minute or critical bug fixes can also live in a `release` branch, but hopefully, those were tackled beforehand.
 
-When a `release` branch is created, it is named using a version number. In our case, these numbers follow the [#versioning-nomenclature] specified further below.
+When a `release` branch is created, it is named using a version number. In our case, these numbers follow the [versioning nomenclature](#versioning-nomenclature) specified further below.
 
 An example of a `release` branch name is `release-1.1.0`.
 
