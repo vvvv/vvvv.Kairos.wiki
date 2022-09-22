@@ -150,7 +150,7 @@ A few more technical details about the `develop` branch:
 
 ### Feature branches
 
-`feature` branches are where the magic happens, and are by default named using the `feature-my-feature` naming convention, always starting with a `feature-` prefix, and then followed by the name of the actual feature, using lowercase for all words, and dashes instead of spaces if needed. 
+`feature` branches are where the magic happens, and are by default named using the `feature/my-feature` naming convention, always starting with a `feature/` prefix, and then followed by the name of the actual feature, using lowercase for all words, and dashes instead of spaces if needed. 
 
 Whenever you want to start working on something new, be it a bug fix, adding a new feature or updating an older existing feature, chances are good you are in need of a new `feature` branch.
 
@@ -160,7 +160,7 @@ The idea with these branches is that you keep them open for as long as the featu
 
 How these types of branches are used can vary from team to team, and even from feature to feature, but as a rule of thumb try to keep your feature branches as specific as possible in order to prevent having long-lived branches that involve multiple people and changes over a long span of time. 
 
-So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature-scrollbar-widget` branch, than to create a `feature-ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
+So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature/scrollbar-widget` branch, than to create a `feature/ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
 
 A tidy repo is an easy-to-handle repo :).
 
