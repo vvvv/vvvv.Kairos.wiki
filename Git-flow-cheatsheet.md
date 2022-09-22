@@ -76,7 +76,7 @@ Don't forget to push your tags with:
 
 The version argument hereby marks the new hotfix release name.
 
-## Finish a hotfix
+## Finish up a hotfix
 
 `git flow hotfix finish VERSION`
 
