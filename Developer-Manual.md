@@ -32,7 +32,7 @@ If it's a development specific discussion you are after, then you can find us [h
 
 ## General workflow
 
-In general, for Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow. 
+In general, for Kairos we are using the [git flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow. 
 
 But before we dive into that, let us go over the basics of working with git in a quick and dirty summary.
 
@@ -101,7 +101,7 @@ A more in-depth explanation of git stash and how to use it can be found [here](h
 
 ## Git branching strategy
 
-In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy.
+In Kairos we are using the [git flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy.
 
 We will dive into the details in the sections below.
 
@@ -111,7 +111,7 @@ As you read this you will probably think it sounds complicated and error-prone.
 
 Rest assured, there is a full list of command line tools as well as UI tools in Git Extensions which will automate most of this stuff for you. Everything from creating branches based off the right branch, to proper naming, to merging to the right branch, to deleting unused branches is automated. 
 
-After you do this once or twice you won't even have to think about it (see [git-flow command cheat sheet](#git-flow-command-cheat-sheet) and [Using git-flow UI in Git-Extensions](#using-git-flow-ui-in-git-extensions) for more on this).
+After you do this once or twice you won't even have to think about it (see [[Git flow command cheat sheet|Git-flow-cheatsheet]] and [Using git flow UI in Git-Extensions](#using-git-flow-ui-in-git-extensions) for more on this).
 
 The important thing, for now, is that you grasp the core concepts. We will cover the "how" behind all this later on.
 
@@ -183,27 +183,8 @@ Lastly, when a `release` branch is finished, it is merged back into `main` while
 One last thing to mention on `hotfix` branches is that when they are closed, they need to be merged not only with `main` but also with `develop` to ensure the fixes actually make it into the rest of the codebase and remain there in future releases.
 
 ### Examples
-### git-flow command cheat sheet
 
-#### git-flow initialization
-
-This only needs to be run once per repo when it's created. You don't need to do this for Kairos (to be confirmed).
-
-`git flow init`
-
-#### Start a new feature
-
-`git flow feature start MYFEATURE`
-
-#### Finish up a feature
-
-`git flow feature finish MYFEATURE`
-
-#### Publish a feature
-
-`git flow feature publish MYFEATURE`
-
-### Using git-flow UI in Git-Extensions
+### Using git flow UI in Git-Extensions
 
 ![image](https://user-images.githubusercontent.com/4723298/191775253-6dd7b0ee-fc62-4866-a7e8-4cf76eed3493.png)
 
