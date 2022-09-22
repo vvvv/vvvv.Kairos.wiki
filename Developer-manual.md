@@ -188,7 +188,9 @@ One last thing to mention on `hotfix` branches is that when they are closed, the
 
 ### Summary
 
-Well that was a lot to take in, and since they say an image is worth a thousand words, here is all that text in a nice little diagram:
+Well, that was a lot to take in! 
+
+And since they say an image is worth a thousand words, here is all that text in a nice easy-to-digest diagram:
 
 <br>
 <p align="center">
