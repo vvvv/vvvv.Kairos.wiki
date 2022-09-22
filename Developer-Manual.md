@@ -105,7 +105,7 @@ In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-br
 
 We will dive into the details in the sections below.
 
-**Just as a heads up:** 
+### Just as a heads up 
 
 As you read this you will probably think it sounds complicated and error-prone. 
 
