@@ -117,8 +117,8 @@ If you are doing things right, chances are high you will never need to think abo
 
 A few more technical details about the `main` branch:
 * `develop` branches off of `main`
-* `hotfix branches` branch off of `main`
-* Only `develop`, and `hot-fix` branches are merged back into `main`
+* `hotfix` branches branch off of `main`
+* Only `develop`, and `hotfix` branches are merged back into `main`
 
 ### Develop branch
 
@@ -126,18 +126,19 @@ The `develop` branch serves as the basis for all developer work. While the gener
 
 The general idea is that the last known, unreleased merged state of the codebase lives in `develop`, and that all developers begin working on new features, bug fixes and related tasks using `develop` as the starting point. 
 
-Whenever a feature or bug-fix is finished, the changes can be merged back from their special use branches into `develop`, leaving the changes ready to be picked up by other members of the team, for example pulling and merging the changes to their own `feature branches`.
+Whenever a feature or bug-fix is finished, the changes can be merged back from their special use branches into `develop`, leaving the changes ready to be picked up by other members of the team, for example pulling and merging the changes to their own `feature` branches.
 
 Given the fact that `develop` is the common source of truth, it is important to attempt to keep it as stable as possible, as a broken `develop` branch can potentially block everyone's work if not dealt with promptly.
 
 A few more technical details about the `develop` branch:
-* All `feature branches` branch off of `develop`
-* All `release branches` branch off of `develop`
-* `feature branches` can benefit from pulling changes made to `develop` after the `feature branch` was created
+* All `feature` branches branch off of `develop`
+* All `release` branches branch off of `develop`
+* `feature` branches can benefit from pulling changes made to `develop` after the `feature` branch was created
 * When the features that are going into a release are finished and stabilized, `develop` should be merged back into `main` (this will likely be handled by a team member in charge of releases)
 
 ### Feature branches
 ### Release branches
+### Hotfix branches
 ### Examples
 ### git-flow command cheat sheet
 ### Using git-flow UI in Git-Extensions
