@@ -164,6 +164,3 @@ In order to pack and push those nugets, we're relying on [Github Actions](https:
 
 - It builds and packs those four different libraries and pushes them independently to [nuget.org](https://www.nuget.org/)
 - Creates a new [Github Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) and a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging
-
-# Devops
-## git actions
