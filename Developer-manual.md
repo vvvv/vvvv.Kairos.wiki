@@ -190,9 +190,15 @@ One last thing to mention on `hotfix` branches is that when they are closed, the
 
 Well that was a lot to take in, and since they say an image is worth a thousand words, here is all that text in a nice little diagram:
 
-![image](https://user-images.githubusercontent.com/4723298/191795659-44442461-1021-47c9-b91c-65d64a4c9ace.png)
+<br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/4723298/191795659-44442461-1021-47c9-b91c-65d64a4c9ace.png" align="center" width="750px"/>
+<br>
+Source <a href="https://nvie.com/posts/a-successful-git-branching-model/">here</a>
+</p>
+<br>
 
-Hopefully, now it all starts to make sense.
+Hopefully, it all starts to make sense now.
 
 # Releases
 
