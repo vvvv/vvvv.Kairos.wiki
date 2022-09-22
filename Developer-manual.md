@@ -111,7 +111,7 @@ As you read this you will probably think it sounds complicated and error-prone.
 
 Rest assured, there is a full list of command line tools as well as UI tools in Git Extensions which will automate most of this stuff for you. Everything from creating branches based off the right branch, to proper naming, to merging to the right branch, to deleting unused branches is automated. 
 
-After you do this once or twice you won't even have to think about it (see [[Git flow command cheat sheet|Git-flow-cheatsheet]] and [Using git flow UI in Git-Extensions](#using-git-flow-ui-in-git-extensions) for more on this).
+After you do this once or twice you won't even have to think about it (see [[Git flow command cheat sheet|Git-flow-cheatsheet]] and [[Using git flow UI in Git-Extensions|Using-git-flow-UI-in-Git-Extensions]] for more on this).
 
 The important thing, for now, is that you grasp the core concepts. We will cover the "how" behind all this later on.
 
@@ -183,10 +183,6 @@ Lastly, when a `release` branch is finished, it is merged back into `main` while
 One last thing to mention on `hotfix` branches is that when they are closed, they need to be merged not only with `main` but also with `develop` to ensure the fixes actually make it into the rest of the codebase and remain there in future releases.
 
 ### Examples
-
-### Using git flow UI in Git-Extensions
-
-![image](https://user-images.githubusercontent.com/4723298/191775253-6dd7b0ee-fc62-4866-a7e8-4cf76eed3493.png)
 
 # Releases
 
