@@ -99,7 +99,7 @@ When you have local changes that you are not ready to commit, but that you don't
 
 A more in-depth explanation of git stash and how to use it can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
 
-## Git Branching strategy
+## Git branching strategy
 
 In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy.
 
@@ -191,7 +191,7 @@ One last thing to mention on `hotfix` branches is that when they are closed, the
 # Releases
 
 ## Release strategy
-## Release vs Pre-release
+## Release vs pre-release
 ## Versioning nomenclature
 
 For an in-depth explanation of this versioning scheme head [here](https://semver.org/).
