@@ -194,7 +194,7 @@ And since they say an image is worth a thousand words, here is all that text in 
 
 <br>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/4723298/191795659-44442461-1021-47c9-b91c-65d64a4c9ace.png" align="center" width="700px"/>
+<img src="https://user-images.githubusercontent.com/4723298/191795659-44442461-1021-47c9-b91c-65d64a4c9ace.png" align="center" width="650px"/>
 <br>
 Source <a href="https://nvie.com/posts/a-successful-git-branching-model/">here</a>
 </p>
