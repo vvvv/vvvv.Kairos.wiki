@@ -101,11 +101,13 @@ A more in-depth explanation of git stash and how to use it can be found [here](h
 
 ## Git Branching strategy
 
-In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy. 
+In Kairos we are using the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) workflow which proposes a specific branch management strategy.
 
 We will dive into the details in the sections below.
 
-### Main branch
+**Just as a heads up:** as you read this you will probably think it sounds complicated and error-prone. Rest assured, there is a full list of command line tools as well as UI tools in Git Extensions which will automate most of this stuff for you, everything from creating branches based off the right branch, to proper naming, to merging to the right branch, to deleting unused branches is automated. After you do this once or twice you won't even have to think about it that much. Now breathe...
+
+## Main branch
 
 The `main` branch is where the stabilized, tested and reviewed version of the codebase lives. 
 
