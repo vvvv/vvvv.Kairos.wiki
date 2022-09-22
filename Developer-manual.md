@@ -49,11 +49,13 @@ When working with git you would normally go through a process like this:
 
 Of course, this is an oversimplified summary of how things usually go with git. You can educate yourself on the basis of git with a multitude of resources online (just search for "git beginner tutorial" and click on what calls your attention).
 
-For now, we will assume you are familiar with the basics of git and can find your way around Git Extensions.  In the upcoming sections, we will cover specific core concepts and practices that are sometimes overlooked in a general git workflow, setting the basis for healthier and less-painful collaboration.
+For now, we will assume you are familiar with the basics of git and can find your way around Git Extensions.  
+
+In the upcoming sections, we will cover specific core concepts and practices that are sometimes overlooked in a general git workflow, setting the basis for healthier and less-painful collaboration.
 
 ### Atomic commits
 
-When committing your changes, try to group your changes in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit.
+When committing your changes, try to group them in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit.
 
 For example, if you have made several changes locally, and some of them are related to a bug fix, but others are adding a new feature, then you should split the changes into at least two separate commits.
 
@@ -63,21 +65,21 @@ As a rule of thumb, if your commit message is using the word "and" there is a go
 
 Giving your commits meaningful and descriptive commit messages is crucial in a healthy git workflow. 
 
-One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "_Finished the day_", "_What was I doing?_" or "_Fixed A, Renamed class X to Y, improved stability and refactored project Z_", you will find things are not as enjoyable and easy as they could.
+One of the strengths of git is the possibility to go back to a previous commit, or even rollback specific changes, but if your git history is full of cryptic or convoluted messages like "_Finished the day_", "_What was I doing?_" or "_Fixed A, Renamed class X to Y, improved stability and refactored project Z_", you will find things are not as enjoyable and easy as they could be.
 
 In general, try to stick to short descriptive messages. When possible try to explain the "why" of your changes rather than the "what", this is because git itself will often show you what changes (which file, line, etc.) so there is not so much added value in covering such explanations in your message. The "why" however might be more difficult to infer from just looking at the code, and this is where your message becomes important. 
 
 If you need to express more complex ideas, use a header line of 50 characters or less and then a body paragraph with the details.
 
-A more in-depth discussion on git commit message best practices (with great examples) can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
+A more in-depth discussion on git commit message best practices with great examples can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
 
 ### Try to keep it stable!
 
-As you add changes to the project, keep in mind that others will be affected by what you change. If you are working in your own feature branch it doesn't matter if you push a commit that leaves the system in a broken or unstable state. However, if you are merging your changes into a branch that others use regularly (like the `develop` branch), it is highly recommended to make sure everything is working and as stable as possible before pushing such changes.
+As you add changes to the project, keep in mind that others will be affected by what you change. If you are working in your own `feature` branch it doesn't matter so much if you push a commit that leaves the system in a broken or unstable state. However, if you are merging your changes into a branch that others use regularly (like the `develop` branch), it is highly recommended to make sure everything is working and as stable as possible before pushing such changes.
 
-Give yourself some time to verify that not only your own logic is working, but also try to test parts of the system that depend on the modules/files you have changed. You'd be surprised as to how often something you may consider to be totally unrelated can break because of a seemingly isolated change somewhere else on a system.
+Give yourself some time to verify that not only your own logic is working, but also try to test parts of the system that depend on the modules/files you have changed. You'd be surprised as to how often something you may consider to be totally unrelated can break because of a seemingly isolated change somewhere else on the system.
 
-Lastly, if there are suits of tests available, make sure you run them (yes, all of them!) before merging your work into a common branch. It can't hurt and can potentially save you a lot of stress and embarrassment, not to mention the frustration of your other team members.
+Lastly, if there are suits of tests available, make sure you run them (yes, **all** of them!) before merging your work into a common branch. It can't hurt and can potentially save you a lot of stress and embarrassment, not to mention the frustration of your other team members.
 
 ### Keeping things synchronized
 
@@ -87,17 +89,17 @@ While this can sometimes be unavoidable, staying in sync with the repository's r
 
 For this reason, a frequent synchronization practice is recommended. This can be achieved with a combination of regular `pull`s and `fetch`es, which will allow you to keep closer track of what parts of the system are changing, who is working on them, and how that may affect your current work.
 
-In general, `git fetch` is a "safer" action since it will have no direct effect on your local codebase. `git pull` on the other hand will do a `fetch` and a `merge`, which may result in unwanted changes to your local codebase and potential conflicts.
+In general, `git fetch` is a "safer" action since it will have no direct effect on your local codebase. `git pull` on the other hand will do a `fetch` _and_ a `merge`, which may result in unwanted changes to your local codebase and potential conflicts.
 
-A good explanation of the differences between git pull and git fetch, when to use them and how they work can be found [here](https://www.gitkraken.com/learn/git/problems/git-pull-vs-fetch).
+A good explanation of the differences between `git pull` and `git fetch`, when to use them and how they work can be found [here](https://www.gitkraken.com/learn/git/problems/git-pull-vs-fetch).
 
 ### Stash is your friend
 
-When in doubt, stash it! 
+When in doubt, `stash` it! 
 
-When you have local changes that you are not ready to commit, but that you don't want to lose while doing a `pull`, `merge` or other potentially dangerous operations, remember that you can always `stash` your uncommitted changes. This will store your changes safely, allowing you to carry on with the tasks at hand, and also later to easily recover them from your stash and merge them back into your local working copy.
+When you have local changes that you are not ready to commit, but that you don't want to lose while doing a `pull`, `merge` or other potentially dangerous operations, remember that you can always `stash` your uncommitted changes. This will store your changes safely, allowing you to carry on with the tasks at hand. You can then later easily recover them from your stash and merge them back into your local working copy.
 
-A more in-depth explanation of git stash and how to use it can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
+A more in-depth explanation of `git stash` and how to use it can be found [here](https://www.freecodecamp.org/news/git-stash-explained/).
 
 ## Git branching strategy
 
@@ -109,7 +111,9 @@ We will dive into the details in the sections below.
 
 As you read this you will probably think it sounds complicated and error-prone. 
 
-Rest assured, there is a full list of command line tools as well as UI tools in Git Extensions which will automate most of this stuff for you. Everything from creating branches based off the right branch, to proper naming, to merging to the right branch, to deleting unused branches is automated. 
+Rest assured, there is a full list of command line tools as well as UI tools in Git Extensions which will automate most of this stuff for you. 
+
+Everything from creating branches based off the right branch, to proper naming, to merging to the right branch, to deleting unused branches is automated. 
 
 After you do this once or twice you won't even have to think about it (see [[Git flow command cheat sheet|Git-flow-cheatsheet]] and [[Using git flow UI in Git-Extensions|Using-git-flow-UI-in-Git-Extensions]] for more on this).
 
@@ -119,7 +123,7 @@ Now breathe...
 
 ### Main branch
 
-The `main` branch is where the stabilized, tested and reviewed version of the codebase lives. 
+The `main` branch is where the _stabilized_, _tested_ and _reviewed_ version of the codebase lives. 
 
 This branch should ideally not be modified directly by any of the developers and is used almost exclusively to generate releases.
 
@@ -136,17 +140,17 @@ A few more technical details about the `main` branch:
 
 The `develop` branch serves as the basis for all developer work. While the general intention is to keep this branch as stable as possible, it is not unlikely to eventually run into a broken or unstable `develop` branch.
 
-The general idea is that the last known, unreleased merged state of the codebase lives in `develop`, and that all developers begin working on new features, bug fixes and related tasks using `develop` as the starting point. 
+The general idea is that the last known, unreleased merged state of the codebase lives in `develop`, and that all developers begin working on new features, bug fixes and related tasks using `develop` as their starting point. 
 
 Whenever a feature or bug-fix is finished, the changes can be merged back from their special use branches into `develop`, leaving the changes ready to be picked up by other members of the team, for example pulling and merging the changes to their own `feature` branches.
 
-Given the fact that `develop` is the common source of truth, it is important to attempt to keep it as stable as possible, as a broken `develop` branch can potentially block everyone's work if not dealt with promptly.
+Given the fact that `develop` is the _common source of truth_, it is important to attempt to keep it as stable as possible, as a broken `develop` branch can potentially block everyone's work if not dealt with promptly.
 
 A few more technical details about the `develop` branch:
 * All `feature` branches branch off of `develop`
 * All `release` branches branch off of `develop`
 * `feature` branches can benefit from pulling changes made to `develop` after the `feature` branch was created
-* When the features that are going into a release are finished and stabilized, `develop` should be merged back into `main` (this will likely be handled by a team member in charge of releases)
+* When the features that are going into a release are _finished and stabilized_, `develop` should be merged back into `main` (this will likely be handled by a team member in charge of releases)
 
 ### Feature branches
 
@@ -158,7 +162,7 @@ You can think of a `feature` branch as a separated sandbox where you, and potent
 
 The idea with these branches is that you keep them open for as long as the feature is being worked on, and once it is finished and stabilized, the `feature` branch is merged back into `develop` and is then deleted.
 
-How these types of branches are used can vary from team to team, and even from feature to feature, but as a rule of thumb try to keep your feature branches as specific as possible in order to prevent having long-lived branches that involve multiple people and changes over a long span of time. 
+How these types of branches are used can vary from team to team, and even from feature to feature, but as a rule of thumb try to keep your `feature` branches as specific as possible in order to prevent having long-lived branches that involve multiple people and changes over a long span of time. 
 
 So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature/scrollbar-widget` branch, than to create a `feature/ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
 
@@ -168,21 +172,19 @@ A tidy repo is an easy-to-handle repo :).
 
 A `release` branch is a very purpose-specific type of branch used exclusively to generate new releases of the codebase.
 
-Chances are high that as a developer you will never have to deal with these branches, but if you are really interested, a `release` branch is always branched off of `develop`, and should contain only minimal commits dealing specifically with version number updates, changelog updates and potentially documentation updates that reflect how this new release differs from the previous one. In rare cases, last-minute or critical bug fixes can also live in a `release` branch, but hopefully, those were tackled beforehand.
+Chances are high that as a developer you will never have to deal with these branches, but if you are really interested, a `release` branch is always branched off of `develop`, and should contain only minimal commits dealing specifically with version number updates, changelog updates and potentially documentation updates that reflect how this new release differs from the previous one. In rare cases, last-minute or minimal bug fixes can also live in a `release` branch, but hopefully, those were tackled beforehand.
 
 When a `release` branch is created, it is named using a version number. In our case, these numbers follow the [versioning nomenclature](#versioning-nomenclature) specified further below.
 
 An example of a `release` branch name is: `release/1.1.0`.
 
-Lastly, when a `release` branch is finished, it is merged back into `main` while also creating an [annotated tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) including the release version number and a descriptive comment detailing any release relevant information. This allows other teammates and your future self to easily locate previous release versions in the git tree. It must also be merged back into `develop` to make sure any documentation updates and changes make it into the general codebase.
+Lastly, when a `release` branch is finished, it is merged back into `main` while also creating an [annotated tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) including the release version number and a descriptive comment detailing any release-relevant information. This allows other teammates and your future self to easily locate previous release versions in the git tree. It must also be merged back into `develop` to make sure any documentation updates and changes make it into the general codebase.
 
 ### Hotfix branches
 
 `hotfix` branches are probably the least common type of branches in the git flow paradigm. They are exclusively used to apply small or high-priority fixes to a version of the software that has been released already. For this reason, they are the only branches other than `develop` that branch off directly from `main`.
 
 One last thing to mention on `hotfix` branches is that when they are closed, they need to be merged not only with `main` but also with `develop` to ensure the fixes actually make it into the rest of the codebase and remain there in future releases.
-
-### Examples
 
 # Releases
 
