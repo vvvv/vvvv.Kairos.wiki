@@ -174,6 +174,8 @@ One last thing to mention on `hotfix` branches is that when they are closed, the
 ### git-flow command cheat sheet
 ### Using git-flow UI in Git-Extensions
 
+![image](https://user-images.githubusercontent.com/4723298/191775253-6dd7b0ee-fc62-4866-a7e8-4cf76eed3493.png)
+
 # Releases
 
 ## Release strategy
