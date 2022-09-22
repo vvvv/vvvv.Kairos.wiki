@@ -201,7 +201,7 @@ This only needs to be run once per repo when it's created. You don't need to do 
 
 #### Publish a feature
 
-git flow feature publish MYFEATURE
+`git flow feature publish MYFEATURE`
 
 ### Using git-flow UI in Git-Extensions
 
