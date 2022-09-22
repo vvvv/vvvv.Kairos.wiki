@@ -137,6 +137,19 @@ A few more technical details about the `develop` branch:
 * When the features that are going into a release are finished and stabilized, `develop` should be merged back into `main` (this will likely be handled by a team member in charge of releases)
 
 ### Feature branches
+
+`feature` branches are where the magic happens. Whenever you want to start working on something new, be it a bug fix, adding a new feature or updating an older existing feature, chances are good you are in need of a new `feature` branch.
+
+You can think of a `feature` branch as a separated sandbox where you, and potentially other teammates who are working with you on the same feature, can work on without disturbing or destabilizing the codebase for the rest of the team.
+
+The idea with these branches is that you keep them open for as long as the feature is being worked on, and once it is finished and stabilized, the `feature` branch is merged back into `develop` and is then deleted.
+
+How these types of branches are used can vary from team to team, and even from feature to feature, but as a rule of thumb try to keep your feature branches as specific as possible in order to prevent having long-lived branches that involve multiple people and changes over a long span of time. 
+
+So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature-scrollbar-widget` branch, than to create a `ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
+
+A tidy repo is an easy to handle repo :).
+
 ### Release branches
 ### Hotfix branches
 ### Examples
