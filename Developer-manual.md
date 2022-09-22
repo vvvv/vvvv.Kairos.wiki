@@ -186,6 +186,14 @@ Lastly, when a `release` branch is finished, it is merged back into `main` while
 
 One last thing to mention on `hotfix` branches is that when they are closed, they need to be merged not only with `main` but also with `develop` to ensure the fixes actually make it into the rest of the codebase and remain there in future releases.
 
+### Summary
+
+Well that was a lot to take in, and since they say an image is worth a thousand words, here is all that text in a nice little diagram:
+
+![image](https://user-images.githubusercontent.com/4723298/191795659-44442461-1021-47c9-b91c-65d64a4c9ace.png)
+
+Hopefully, now it all starts to make sense.
+
 # Releases
 
 ## Release strategy
