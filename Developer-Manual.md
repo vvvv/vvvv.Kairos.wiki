@@ -138,7 +138,9 @@ A few more technical details about the `develop` branch:
 
 ### Feature branches
 
-`feature` branches are where the magic happens. Whenever you want to start working on something new, be it a bug fix, adding a new feature or updating an older existing feature, chances are good you are in need of a new `feature` branch.
+`feature` branches are where the magic happens, and are by default named using the `feature-my-feature` naming convention, always starting with a `feature-` prefix, and then followed by the name of the actual feature, using lowercase for all words, and dashes instead of spaces if needed. 
+
+Whenever you want to start working on something new, be it a bug fix, adding a new feature or updating an older existing feature, chances are good you are in need of a new `feature` branch.
 
 You can think of a `feature` branch as a separated sandbox where you, and potentially other teammates who are working with you on the same feature, can work on without disturbing or destabilizing the codebase for the rest of the team.
 
@@ -146,12 +148,28 @@ The idea with these branches is that you keep them open for as long as the featu
 
 How these types of branches are used can vary from team to team, and even from feature to feature, but as a rule of thumb try to keep your feature branches as specific as possible in order to prevent having long-lived branches that involve multiple people and changes over a long span of time. 
 
-So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature-scrollbar-widget` branch, than to create a `ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
+So for example, if you need to add a new scrollbar widget to the UI, it is best to create a `feature-scrollbar-widget` branch, than to create a `feature-ui` branch where all UI changes will live. In this way, you can be sure that other people who are working on the UI don't depend on you finishing your work in order for theirs to be merged back into `develop`, and also, you can rest easy knowing that as soon as you finish your work, the branch is gone for good and no one in the team will have to look at a massively long list of old feature branches.
 
-A tidy repo is an easy to handle repo :).
+A tidy repo is an easy-to-handle repo :).
 
 ### Release branches
+
+A `release` branch is a very purpose-specific type of branch used exclusively to generate new releases of the codebase.
+
+Chances are high that as a developer you will never have to deal with these branches, but if you are really interested, a `release` branch is always branched off of `develop`, and should contain only minimal commits dealing specifically with version number updates, changelog updates and potentially documentation updates that reflect how this new release differs from the previous one. In rare cases, last-minute or critical bug fixes can also live in a `release` branch, but hopefully, those were tackled beforehand.
+
+When a `release` branch is created, it is named using a version number. In our case, these numbers follow the [#versioning-nomenclature] specified further below.
+
+An example of a `release` branch name is `release-1.1.0`.
+
+Lastly, when a `release` branch is finished, it is merged back into `main` while also creating an [annotated tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) including the release version number and a descriptive comment detailing any release relevant information. This allows other teammates and your future self to easily locate previous release versions in the git tree. It must also be merged back into `develop` to make sure any documentation updates and changes make it into the general codebase.
+
 ### Hotfix branches
+
+`hotfix` branches are probably the least common type of branches in the git flow paradigm. They are exclusively used to apply small or high-priority fixes to a version of the software that has been released already. For this reason, they are the only branches other than `develop` that branch off directly from `main`.
+
+One last thing to mention on `hotfix` branches is that when they are closed, they need to be merged not only with `main` but also with `develop` to ensure the fixes actually make it into the rest of the codebase and remain there in future releases.
+
 ### Examples
 ### git-flow command cheat sheet
 ### Using git-flow UI in Git-Extensions
