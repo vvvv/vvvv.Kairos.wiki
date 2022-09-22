@@ -117,7 +117,7 @@ The important thing, for now, is that you grasp the core concepts. We will cover
 
 Now breathe...
 
-## Main branch
+### Main branch
 
 The `main` branch is where the stabilized, tested and reviewed version of the codebase lives. 
 
