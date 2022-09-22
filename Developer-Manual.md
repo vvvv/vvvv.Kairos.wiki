@@ -51,7 +51,7 @@ Of course, this is an oversimplified summary of how things usually go with git. 
 
 For now, we will assume you are familiar with the basics of git and can find your way around Git Extensions.  In the upcoming sections, we will cover specific core concepts and practices that are sometimes overlooked in a general git workflow, setting the basis for healthier and less-painful collaboration.
 
-#### Atomic commits
+### Atomic commits
 
 When committing your changes, try to group your changes in logical functional groups. This means that it is best to try to avoid mixing multiple non-related changes in the same commit.
 
@@ -59,7 +59,7 @@ For example, if you have made several changes locally, and some of them are rela
 
 As a rule of thumb, if your commit message is using the word "and" there is a good chance you would be better off splitting it into two or more commits.
 
-#### Meaningful git commit messages
+### Meaningful git commit messages
 
 Giving your commits meaningful and descriptive commit messages is crucial in a healthy git workflow. 
 
@@ -71,7 +71,7 @@ If you need to express more complex ideas, use a header line of 50 characters or
 
 A more in-depth discussion on git commit message best practices (with great examples) can be found [here](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/).
 
-#### Try to keep it stable!
+### Try to keep it stable!
 
 As you add changes to the project, keep in mind that others will be affected by what you change. If you are working in your own feature branch it doesn't matter if you push a commit that leaves the system in a broken or unstable state. However, if you are merging your changes into a branch that others use regularly (like the `develop` branch), it is highly recommended to make sure everything is working and as stable as possible before pushing such changes.
 
