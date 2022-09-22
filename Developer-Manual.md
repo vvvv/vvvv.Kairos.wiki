@@ -165,4 +165,4 @@ Under the hood, some depend on others, but that's not something the end-user sho
 In order to pack and push those nugets, we're relying on [Github Actions](https://docs.github.com/en/actions). Think of _Actions_ as small scripts that can be chained one after the other in what's called a _workflow_. Those _Actions_ can do many things, from packing and pushing a nuget to making phone-calls. In our case, the workflow file we're using does a few things :
 
 - It builds and packs those four different libraries and pushes them independently to [nuget.org](https://www.nuget.org/)
-- Creates a new [Github Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) and a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging
+- Creates a new [Github Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) and a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
