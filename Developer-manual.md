@@ -47,7 +47,7 @@ When working with git you would normally go through a process like this:
 7. Push your committed changes to the remote repository
 8. When satisfied with your work, merge your branch back into a more general branch (more details on this in [Git branching strategy](#git-branching-strategy))
 
-Of course, this is an oversimplified summary of how things usually go with git. You can educate yourself on the basis of git with a multitude of resources online (just search git beginner tutorial and click on what calls your attention).
+Of course, this is an oversimplified summary of how things usually go with git. You can educate yourself on the basis of git with a multitude of resources online (just search for "git beginner tutorial" and click on what calls your attention).
 
 For now, we will assume you are familiar with the basics of git and can find your way around Git Extensions.  In the upcoming sections, we will cover specific core concepts and practices that are sometimes overlooked in a general git workflow, setting the basis for healthier and less-painful collaboration.
 
