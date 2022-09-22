@@ -160,7 +160,7 @@ Chances are high that as a developer you will never have to deal with these bran
 
 When a `release` branch is created, it is named using a version number. In our case, these numbers follow the [versioning nomenclature](#versioning-nomenclature) specified further below.
 
-An example of a `release` branch name is `release-1.1.0`.
+An example of a `release` branch name is: `release-1.1.0`.
 
 Lastly, when a `release` branch is finished, it is merged back into `main` while also creating an [annotated tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) including the release version number and a descriptive comment detailing any release relevant information. This allows other teammates and your future self to easily locate previous release versions in the git tree. It must also be merged back into `develop` to make sure any documentation updates and changes make it into the general codebase.
 
