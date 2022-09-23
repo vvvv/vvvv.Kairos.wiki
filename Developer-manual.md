@@ -278,7 +278,7 @@ Pre-release versions should not be expected to be stable. Some features they con
 
 Unstable does not mean broken though! If something in your branch is totally broken or makes the library unusable, please do not commit to develop!
 
-## Generating nugets
+## Nugets
 
 Kairos offers four different libraries :
 
@@ -289,7 +289,4 @@ Kairos offers four different libraries :
 
 Under the hood, some depend on others, but that's not something the end-user should be concerned about. Even though the source code for those libraries lives in the same repo, they are still four independent nugets that can be used independently from each other.
 
-In order to pack and push those nugets, we're relying on [Github Actions](https://docs.github.com/en/actions). Think of _Actions_ as small scripts that can be chained one after the other in what's called a _workflow_. Those _Actions_ can do many things, from packing and pushing a nuget to making phone-calls. In our case, the workflow file we're using does a few things :
-
-- It builds and packs those four different libraries and pushes them independently to [nuget.org](https://www.nuget.org/)
-- Creates a new [Github Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) and a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
+As a consequence, they all might have different version numbers : a new version of `VL.LayerX` does not necessarily trigger a new version of `VL.AlchemX`, and so on. In case of packages depending on each other, the `.nuspec` file dictates which version said library depends on.
