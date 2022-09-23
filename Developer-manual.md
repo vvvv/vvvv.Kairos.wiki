@@ -12,6 +12,7 @@ For the rest of this guide, it is assumed you have already installed and configu
 * [Git Extensions](http://gitextensions.github.io/)
 * [P4 Merge](https://www.perforce.com/downloads/visual-merge-tool) (or take your pick from one of the [following diff tools](https://www.devopsschool.com/blog/list-of-top-git-diff-and-merge-gui-based-tools/))
 * [MergeVLDocs](https://github.com/vvvv/MergeVLDocs)
+* [GammaLauncher](https://github.com/sebescudie/GammaLauncher)
 
 You will also need a working [github](https://github.com/) account if you want to push your own changes and improvements to the repository.
 
@@ -201,6 +202,39 @@ Source <a href="https://nvie.com/posts/a-successful-git-branching-model/">here</
 <br>
 
 Hopefully, it all starts to make sense now.
+
+## Using GammaLauncher
+
+As [explained in the Gray Book](https://thegraybook.vvvv.org/reference/extending/contributing.html?q=package-repositories), when contributing to a library, you will want vvvv gamma to pick the content of your local repository and use it as if it was an actual released nuget. We usually do that by starting `vvvv.exe` with a command-line argument that tells vvvv where to find source for those libraries and treat them as nugets.
+
+Since it can be tedious to rely on a `.bat` file to do that (and potentially multiple ones : what if you want to switch between different set of arguments from one time to the otgher?), a standalone tool called GammaLauncher was developed. With a simple GUI, it allows to pick a vvvv version amongst the ones you have installed and start them with arguments that you enable or disable with simple check-boxes. The idea is that you specify the paths to your source folders (the directories containing all the libraries you're working on) in the launcher's settings, and it takes care of starting the vvvversion you choose with the correct arguments. No bat files involved!
+
+The Kairos repository does not follow the usual convention for vvvv. Indeed, in order to "see" a nuget, vvvv will look at your source dorectory and expect each sub-folder (the libraries that you have cloned) to have a VL document of the same name at its root. This assumption is not true in our case : vvvv will see a Kairos folder in your source directory, but no `Kairos.vl` document in there. Instead we have dedicated sub-folders for each lib, which in turn contain the VL document vvvv is looking for :
+
+```
+📂 Kairos/
+├─ 🗒️ README.md
+├─ 📂 VL.LerpX/
+│  ├─ ◼️ VL.LerpX.vl
+├─ 📂 VL.AlchemX/
+│  ├─ ◼️ VL.AlchemX.vl
+├─ 📂 VL.Kairos/
+│  ├─ ◼️ VL.Kaios.vl
+[...]
+```
+
+To circumvent that and still let vvvv see all those sub-libraries, we have to explicitly list them all in GammaLauncher's settings. Like that, they will also added to its search path and the library files they contain will be picked up.
+
+In order to specify multiple source directories in GammaLauncher's settings, you can take some inspiration from this snippet :
+
+```xml
+  <PackageReposFolder>
+    <Item>D:\Documents\dev\libraries</Item>
+    <Item>D:\Documents\dev\libraries\Kairos\VL.LerpX</Item>
+    <Item>D:\Documents\dev\libraries\Kairos\VL.AlchemX</Item>
+    (...)
+  </PackageReposFolder>
+```
 
 # Releases
 
