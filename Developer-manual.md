@@ -214,8 +214,8 @@ The Kairos repository does not follow the usual convention for vvvv. Indeed, in 
 ```
 📂 Kairos/
 ├─ 🗒️ README.md
-├─ 📂 VL.LerpX/
-│  ├─ ◼️ VL.LerpX.vl
+├─ 📂 VL.AlchemX/
+│  ├─ ◼️ VL.AlchemX.vl
 ├─ 📂 VL.AlchemX/
 │  ├─ ◼️ VL.AlchemX.vl
 ├─ 📂 VL.Kairos/
@@ -230,7 +230,7 @@ In order to specify multiple source directories in GammaLauncher's settings, you
 ```xml
   <PackageReposFolder>
     <Item>D:\Documents\dev\libraries</Item>
-    <Item>D:\Documents\dev\libraries\Kairos\VL.LerpX</Item>
+    <Item>D:\Documents\dev\libraries\Kairos\VL.LayerX</Item>
     <Item>D:\Documents\dev\libraries\Kairos\VL.AlchemX</Item>
     (...)
   </PackageReposFolder>
@@ -283,7 +283,7 @@ Unstable does not mean broken though! If something in your branch is totally bro
 Kairos offers four different libraries :
 
 - VL.LayerX
-- VL.LerpX
+- VL.AlchemX
 - VL.BindX
 - VL.Kairos
 
