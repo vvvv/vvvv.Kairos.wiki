@@ -238,11 +238,45 @@ In order to specify multiple source directories in GammaLauncher's settings, you
 
 # Releases
 
-## Release strategy
-## Release vs pre-release
-## Versioning nomenclature
+## Versioning scheme
+
+Kairos uses the [semver](https://semver.org/) specification for its version numbers. In a nutshell, it consists of a three-components version number, namely `major`, `minor` and `patch`. A valid semver version number would look like `1.3.5`, where `1` is the `major` component, `3` is `minor` and `5` is `patch`.
+
+Those components actually have a meaning. If you release a new version and actually increment `major`, it means you're introducing breaking changes in your update. Incrementing `minor` means you're bringing a new functionality that does not break anything. Incrementing `minor` means you've just fixed a bug.
+
+Why bothering? Well because that's actually a very useful notification for other developers consuming your library. If they're using version `5.2.1` in their project and you release `6.0.0`, they automatically know that something might break if they upgrade to this new version. They could then decide to stay on the `5.X.X` "branch" until they have time to actually take care of reflecting those breaking changes in their code.
+
+A fourth component also exists in the semver specification : the pre-release tag. It's simply a string that you append after the version number that indicates that your package is in pre-release state, and thus not considered stable (either some features are unstable, or some might be removed/reworked).
+`1.5.3` indicates a stable version, but `1.6.0-preview01` indicates a preview version. The pre-release tag could be anything : `preview`, `rc`(release candidate), `beta`, `alpha`, you name it.
 
 For an in-depth explanation of this versioning scheme head [here](https://semver.org/).
+
+## Release strategy
+
+Say we're aiming to release a shiny new `1.5.0` version. We know already that we want to implement features `A`, `B`, `C` and `D` in there. 
+
+Soon as we start working on this release and have just implemented say an initial version of feature `A` (and only that), it makes sense to release a preview version of `1.5.0`. 
+That would give early feedback from users, allowing to fix bugs and/or improve the lib's UX. For that, we would release `1.5.0-preview01`. Later on, we collect feedback, fix things, implement some new features ready to be tested, and we release `1.5.0-preview02`, and so on. In the end, the release history of the library could look like this :
+
+| Version number    | Changelog                                                  |
+|-------------------|------------------------------------------------------------|
+| `1.4.9`           |                                                            |
+| `1.5.0-preview01` | Adds initial draft of feature A                            |
+| `1.5.0-preview02` | Fixes bug in feature A, adds initial draft of feature B    |
+| `1.5.0-preview03` | Fixes bug in feature B, adds feature C                     |
+| `1.5.0-preview04` | Adds help patches for new features A B and C               |
+| `1.5.0`           | Adds features A B and C with help patches documenting them |
+| `1.5.1`           | Fixes a bug in feature C                                   |
+| `1.5.2`           | Fixes a bug in feature A                                   |
+| `1.6.0-preview01` | Initial draft for feature D                                |
+
+And so on and so forth.
+
+## Release vs pre-release
+
+Pre-release versions should not be expected to be stable. Some features they contain might get removed or drastically changed without notice. 
+
+Unstable does not mean broken though! If something in your branch is totally broken or makes the library unusable, please do not commit to develop!
 
 ## Generating nugets
 
