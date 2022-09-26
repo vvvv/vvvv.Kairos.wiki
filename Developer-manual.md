@@ -207,9 +207,9 @@ Hopefully, it all starts to make sense now.
 
 As [explained in the Gray Book](https://thegraybook.vvvv.org/reference/extending/contributing.html?q=package-repositories), when contributing to a library, you will want vvvv gamma to pick the content of your local repository and use it as if it was an actual released nuget. We usually do that by starting `vvvv.exe` with a command-line argument that tells vvvv where to find source for those libraries and treat them as nugets.
 
-Since it can be tedious to rely on a `.bat` file to do that (and potentially multiple ones : what if you want to switch between different set of arguments from one time to the otgher?), a standalone tool called GammaLauncher was developed. With a simple GUI, it allows to pick a vvvv version amongst the ones you have installed and start them with arguments that you enable or disable with simple check-boxes. The idea is that you specify the paths to your source folders (the directories containing all the libraries you're working on) in the launcher's settings, and it takes care of starting the vvvversion you choose with the correct arguments. No bat files involved!
+Since it can be tedious to rely on a `.bat` file to do that (and potentially multiple ones: what if you want to switch between different set of arguments from one time to the other?), a standalone tool called GammaLauncher was developed. With a simple GUI, it allows to pick a vvvv version amongst the ones you have installed and start them with arguments that you enable or disable with simple check-boxes. The idea is that you specify the paths to your source folders (the directories containing all the libraries you're working on) in the launcher's settings, and it takes care of starting the vvvversion you choose with the correct arguments. No bat files involved!
 
-The Kairos repository does not follow the usual convention for vvvv. Indeed, in order to "see" a nuget, vvvv will look at your source dorectory and expect each sub-folder (the libraries that you have cloned) to have a VL document of the same name at its root. This assumption is not true in our case : vvvv will see a Kairos folder in your source directory, but no `Kairos.vl` document in there. Instead we have dedicated sub-folders for each lib, which in turn contain the VL document vvvv is looking for :
+The Kairos repository does not follow the usual convention for vvvv. Indeed, in order to "see" a nuget, vvvv will look at your source directory and expect each sub-folder (the libraries that you have cloned) to have a VL document of the same name at its root. This assumption is not true in our case: vvvv will see a Kairos folder in your source directory, but no `Kairos.vl` document in there. Instead, we have dedicated sub-folders for each lib, which in turn contain the VL document vvvv is looking for:
 
 ```
 📂 Kairos/
@@ -223,7 +223,7 @@ The Kairos repository does not follow the usual convention for vvvv. Indeed, in 
 [...]
 ```
 
-To circumvent that and still let vvvv see all those sub-libraries, we have to explicitly list them all in GammaLauncher's settings. Like that, they will also added to its search path and the library files they contain will be picked up.
+To circumvent that and still let vvvv see all those sub-libraries, we have to explicitly list them all in GammaLauncher's settings. Like that, they will also be added to its search path and the library files they contain will be picked up.
 
 In order to specify multiple source directories in GammaLauncher's settings, you can take some inspiration from this snippet :
 
@@ -240,14 +240,14 @@ In order to specify multiple source directories in GammaLauncher's settings, you
 
 ## Versioning scheme
 
-Kairos uses the [semver](https://semver.org/) specification for its version numbers. In a nutshell, it consists of a three-components version number, namely `major`, `minor` and `patch`. A valid semver version number would look like `1.3.5`, where `1` is the `major` component, `3` is `minor` and `5` is `patch`.
+Kairos uses the [semver](https://semver.org/) specification for its version numbers. In a nutshell, it consists of a three-component version number, namely `major`, `minor` and `patch`. A valid semver version number would look like `1.3.5`, where `1` is the `major` component, `3` is `minor` and `5` is `patch`.
 
-Those components actually have a meaning. If you release a new version and actually increment `major`, it means you're introducing breaking changes in your update. Incrementing `minor` means you're bringing a new functionality that does not break anything. Incrementing `minor` means you've just fixed a bug.
+Those components actually have a meaning. If you release a new version and actually increment `major`, it means you're introducing breaking changes in your update. Incrementing `minor` means you're bringing new functionality that does not break anything. Incrementing `minor` means you've just fixed a bug.
 
-Why bothering? Well because that's actually a very useful notification for other developers consuming your library. If they're using version `5.2.1` in their project and you release `6.0.0`, they automatically know that something might break if they upgrade to this new version. They could then decide to stay on the `5.X.X` "branch" until they have time to actually take care of reflecting those breaking changes in their code.
+Why bother? Well because that's actually a very useful source of information for other developers consuming your library. If they're using version `5.2.1` in their project and you release `6.0.0`, they automatically know that something might break if they upgrade to this new version. They could then decide to stay on the `5.X.X` "branch" until they have time to actually take care of reflecting those breaking changes in their code.
 
-A fourth component also exists in the semver specification : the pre-release tag. It's simply a string that you append after the version number that indicates that your package is in pre-release state, and thus not considered stable (either some features are unstable, or some might be removed/reworked).
-`1.5.3` indicates a stable version, but `1.6.0-preview01` indicates a preview version. The pre-release tag could be anything : `preview`, `rc`(release candidate), `beta`, `alpha`, you name it.
+A fourth component also exists in the semver specification: the pre-release tag. It's simply a string that you append after the version number that indicates that your package is in pre-release state, and thus not considered stable (either some features are unstable, or some might be removed/reworked).
+`1.5.3` indicates a stable version, but `1.6.0-preview01` indicates a preview version. The pre-release tag could be anything: `preview`, `rc`(release candidate), `beta`, `alpha`, you name it.
 
 For an in-depth explanation of this versioning scheme head [here](https://semver.org/).
 
@@ -255,8 +255,9 @@ For an in-depth explanation of this versioning scheme head [here](https://semver
 
 Say we're aiming to release a shiny new `1.5.0` version. We know already that we want to implement features `A`, `B`, `C` and `D` in there. 
 
-Soon as we start working on this release and have just implemented say an initial version of feature `A` (and only that), it makes sense to release a preview version of `1.5.0`. 
-That would give early feedback from users, allowing to fix bugs and/or improve the lib's UX. For that, we would release `1.5.0-preview01`. Later on, we collect feedback, fix things, implement some new features ready to be tested, and we release `1.5.0-preview02`, and so on. In the end, the release history of the library could look like this :
+Soon as we start working on this release and have just implemented say an initial version of feature `A` (and only that), it makes sense to release a preview version of `1.5.0`.
+
+That would give early feedback from users, allowing them to fix bugs and/or improve the lib's UX. For that, we would release `1.5.0-preview01`. Later on, we collect feedback, fix things, implement some new features ready to be tested, and we release `1.5.0-preview02`, and so on. In the end, the release history of the library could look like this :
 
 | Version number    | Changelog                                                  |
 |-------------------|------------------------------------------------------------|
@@ -289,4 +290,4 @@ Kairos offers four different libraries :
 
 Under the hood, some depend on others, but that's not something the end-user should be concerned about. Even though the source code for those libraries lives in the same repo, they are still four independent nugets that can be used independently from each other.
 
-As a consequence, they all might have different version numbers : a new version of `VL.LayerX` does not necessarily trigger a new version of `VL.AlchemX`, and so on. In case of packages depending on each other, the `.nuspec` file dictates which version said library depends on.
+As a consequence, they all might have different version numbers: a new version of `VL.LayerX` does not necessarily trigger a new version of `VL.AlchemX`, and so on. In case of packages depending on each other, the `.nuspec` file dictates which version said library depends on.
