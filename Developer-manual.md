@@ -223,15 +223,14 @@ The Kairos repository does not follow the usual convention for vvvv. Indeed, in 
 [...]
 ```
 
-To circumvent that and still let vvvv see all those sub-libraries, we have to explicitly list them all in GammaLauncher's settings. Like that, they will also be added to its search path and the library files they contain will be picked up.
+To circumvent that and still let vvvv see all those sub-libraries, we just need to specify the path of this repo in GammaLauncher's settings. Like that, all the sub-folders that match gamma's expectations will be picked up.
 
 In order to specify multiple source directories in GammaLauncher's settings, you can take some inspiration from this snippet :
 
 ```xml
   <PackageReposFolder>
     <Item>D:\Documents\dev\libraries</Item>
-    <Item>D:\Documents\dev\libraries\Kairos\VL.LayerX</Item>
-    <Item>D:\Documents\dev\libraries\Kairos\VL.AlchemX</Item>
+    <Item>D:\Documents\dev\libraries\Kairos\</Item>
     (...)
   </PackageReposFolder>
 ```
@@ -253,7 +252,7 @@ For an in-depth explanation of this versioning scheme head [here](https://semver
 
 ## Release strategy
 
-Say we're aiming to release a shiny new `1.5.0` version. We know already that we want to implement features `A`, `B`, `C` and `D` in there. 
+Say we're aiming to release a shiny new `1.5.0` version. We know already that we want to implement features `A`, `B`, and `C`.
 
 Soon as we start working on this release and have just implemented say an initial version of feature `A` (and only that), it makes sense to release a preview version of `1.5.0`.
 
