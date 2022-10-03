@@ -230,10 +230,12 @@ In order to specify multiple source directories in GammaLauncher's settings, you
 ```xml
   <PackageReposFolder>
     <Item>D:\Documents\dev\libraries</Item>
-    <Item>D:\Documents\dev\libraries\Kairos\</Item>
+    <Item>D:\Documents\dev\libraries\Kairos</Item>
     (...)
   </PackageReposFolder>
 ```
+
+Also, to quickly locate this settings file, focus GammaLauncher and press <kbd>CTRL</kbd> + <kbd>,</kbd>
 
 # Releases
 
