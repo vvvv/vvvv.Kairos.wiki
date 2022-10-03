@@ -2,6 +2,12 @@ AlchemX is a library dedicated to value synthesis. It allows to generate new val
 
 ## Interpolation
 
+![Interpolation techniques](img/wiki_interpolation_techniques.jpg)
+
 ## Blending
 
+![Blending](img/wiki_blend_modes.jpg)
+
 ## Composition 
+
+![Composition](img/wiki_composition.jpg)
