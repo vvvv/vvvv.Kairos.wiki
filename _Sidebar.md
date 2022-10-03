@@ -1,5 +1,7 @@
 # Users documentation
 
+* [[AlchemX]]
+
 # Developers documentation
 
 * [[Developer manual]]
