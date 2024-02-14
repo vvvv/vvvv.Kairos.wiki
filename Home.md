@@ -11,5 +11,5 @@ So far these are the pages we have put together for you:
 
 # Documentation and concepts
 
-A lot of doucmentation, konzepts, ideas of kairos are written down in a miro board. You can find it here:
+A lot of doucmentation, konzepts, ideas of kairos are written down in a miro board. You can find it here:  
 https://miro.com/app/board/uXjVPW7ep68=/
