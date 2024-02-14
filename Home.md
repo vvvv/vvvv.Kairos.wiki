@@ -12,5 +12,5 @@ So far these are the pages we have put together for you:
 # Documentation and concepts
 
 A lot of doucmentation, konzepts, ideas of kairos are written down in a miro board. You can find it here:  
-https://miro.com/app/board/uXjVPW7ep68=/
-Please leave the board as it is. If you want to change anything, please get first in contact with on of the project contributers.
+https://miro.com/app/board/uXjVPW7ep68=/  
+Please leave the board as it is. If you want to change anything, please get first in touch with on of the project contributers.
