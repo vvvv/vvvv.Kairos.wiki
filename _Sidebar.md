@@ -7,4 +7,4 @@
 * [[Developer manual]]
 * [[Git flow cheatsheet]]
 * [[Using git flow UI in Git Extensions]]
-* [[Kairos Deploymnet]]
+* [[Kairos Deployment]]
