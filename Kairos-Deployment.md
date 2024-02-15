@@ -9,6 +9,8 @@ Kairos follows a modular approche. It is composed of the following modules:
 
 Every module lives in a separte folder in this repository. Every module is published as separate nuget. The depedendecis a shown in this graph.
 
+![Specifications - VL Kairos dependency graph](https://github.com/KairosResearchLab/Kairos/assets/358332/7c819185-7ae2-428e-a58c-11b3f4217c18)
+
 ## Step by Step deploymnet guide
 The step by step guide shows the complete publishing process. Id there are changes just in one module, just this and it dependencies could be updated. 
 
