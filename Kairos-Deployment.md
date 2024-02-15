@@ -3,7 +3,7 @@
 Kairos follows a modular approche. It is composed of the following modules:
 * [VL.AlchemX](../tree/main/VL.AlchemX)
 * [VL.LayerX](../tree/main/VL.LayerX)
-* [VL.Kairos.Runtime](../tree/main/Kairos.Runtime) 
+* [VL.Kairos.Runtime](../tree/main/VL.Kairos.Runtime) 
 * [VL.Kairos](../tree/main/VL.Kairos)
 * [VL.Touchy](../tree/main/VL.Touchy) 
 
