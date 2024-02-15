@@ -18,7 +18,11 @@ The step by step guide shows the complete publishing process. Id there are chang
 ![image](https://github.com/KairosResearchLab/Kairos/assets/358332/2f9eb3e7-49b4-49a3-960c-7e0e53313bba)
 * Select the branch to deploy. Normally the main branch.   
 ![image](https://github.com/KairosResearchLab/Kairos/assets/358332/785d4694-3073-472d-9b67-ff197b5aebfd)
-* Increase the version number after the semver specification. More information about this can be find in the [developer sectio](../wiki/Developer-manual#versioning-scheme)
+* Increase the version number after the semver specification. More information about this can be find in the [developer section](../wiki/Developer-manual#versioning-scheme)
+
+### Step 2: Deploy VL.LayerX
+* Update the VL.AlchemX dependency in the nuget specification file [VL.LayerX.nuspec](../tree/main/VL.LayerX/deployment/../tree/main/VL.LayerX.nuspec).  
+* Check actual version of [VL.LayerX on nuget.org](https://www.nuget.org/packages/VL.LayerX)
 
 
 
