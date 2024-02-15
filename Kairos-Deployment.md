@@ -21,7 +21,7 @@ The step by step guide shows the complete publishing process. Id there are chang
 * Increase the version number after the semver specification. More information about this can be find in the [developer section](../wiki/Developer-manual#versioning-scheme)
 
 ### Step 2: Deploy VL.LayerX
-* Update the VL.AlchemX dependency in the nuget specification file [VL.LayerX.nuspec](../blob/main/VL.LayerX/deployment/deployment/VL.LayerX.nuspec).  
+* Update the VL.AlchemX dependency in the nuget specification file [VL.LayerX.nuspec](../blob/main/VL.LayerX/deployment/VL.LayerX.nuspec#L16).  
 * Check actual version of [VL.LayerX on nuget.org](https://www.nuget.org/packages/VL.LayerX)
 
 
