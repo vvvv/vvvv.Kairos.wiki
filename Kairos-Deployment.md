@@ -14,8 +14,12 @@ The step by step guide shows the complete publishing process. Id there are chang
 
 ### Step 1: Deploy VL.AlchemX
 * Check actual version of [VL.AlchemX on nuget.org](https://www.nuget.org/packages/VL.AlchemX)
-* Go to the repository actions an select the workflow 'release-workflow'
+* Go to the repository actions an select the workflow 'release-alchemx' and press Runw-orkflow
 ![image](https://github.com/KairosResearchLab/Kairos/assets/358332/2f9eb3e7-49b4-49a3-960c-7e0e53313bba)
+* Select the branch to deploy. Normally the main branch.   
+![image](https://github.com/KairosResearchLab/Kairos/assets/358332/785d4694-3073-472d-9b67-ff197b5aebfd)
+* Increase the version number after the semver specification. More information about this can be find in the [developer sectio](../wiki/Developer-manual#versioning-scheme)
+
 
 
  
