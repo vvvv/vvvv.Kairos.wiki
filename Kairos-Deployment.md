@@ -14,15 +14,24 @@ The step by step guide shows the complete publishing process. Id there are chang
 
 ### Step 1: Deploy VL.AlchemX
 * Check actual version of [VL.AlchemX on nuget.org](https://www.nuget.org/packages/VL.AlchemX)
-* Go to the repository actions an select the workflow 'release-alchemx' and press Runw-orkflow
+* Go to the repository actions an select the workflow 'release-alchemx' and press Run-workflow
 ![image](https://github.com/KairosResearchLab/Kairos/assets/358332/2f9eb3e7-49b4-49a3-960c-7e0e53313bba)
 * Select the branch to deploy. Normally the main branch.   
 ![image](https://github.com/KairosResearchLab/Kairos/assets/358332/785d4694-3073-472d-9b67-ff197b5aebfd)
 * Increase the version number after the semver specification. More information about this can be find in the [developer section](../wiki/Developer-manual#versioning-scheme)
 
 ### Step 2: Deploy VL.LayerX
+* Wait for the updated VL.AlchemX version
 * Update the VL.AlchemX dependency in the nuget specification file [VL.LayerX.nuspec](../blob/main/VL.LayerX/deployment/VL.LayerX.nuspec#L16).  
 * Check actual version of [VL.LayerX on nuget.org](https://www.nuget.org/packages/VL.LayerX)
+* Go to the repository actions an select the workflow 'release-alchemx' and press Run-workflow  
+![image](https://github.com/KairosResearchLab/Kairos/assets/358332/d1240c30-9dbb-482d-9f5f-370b247040e9)
+* Increase the version number after the semver specification. More information about this can be find in the [developer section](../wiki/Developer-manual#versioning-scheme)
+* Run the workflow
+
+### Step 3: Deploy VL.Kairos.Runtime
+* Wait for the updated VL.LayerX version
+* Update the VL.LayerX dependency in the nuget specification file [VL.Kairos.Runtime.nuspec](../blob/main/VL.Kairos.Runtime/deployment/VL.Kairos.Runtime.nuspec#L16). 
 
 
 
