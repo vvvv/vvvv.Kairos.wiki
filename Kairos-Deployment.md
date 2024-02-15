@@ -58,7 +58,7 @@ The step by step guide shows the complete publishing process. Id there are chang
 * Update the VL.Kairos.Runtime and VL.Touchy dependency in the nuget specification file [VL.Kairos.Runtime.nuspec](../blob/main/VL.Kairos/deployment/VL.Kairos.nuspec#L16). 
 * Check actual version of [VL.Kairos.Runtime on nuget.org](https://www.nuget.org/packages/VL.Kairos.Runtime)
 * Go to the repository actions an select the workflow 'release-kairos' and press Run workflow  
-![image](https://github.com/KairosResearchLab/Kairos/assets/358332/c5b16715-70ca-4177-87a5-b2c0a810095c)
+![image](https://github.com/KairosResearchLab/Kairos/assets/358332/a6b2c7d9-2ffa-46a8-b5b6-c05f4e869d71)
 * Increase the version number after the semver specification. More information about this can be find in the [developer section](../wiki/Developer-manual#versioning-scheme)
 * Add a desciption
 * Run workflow
