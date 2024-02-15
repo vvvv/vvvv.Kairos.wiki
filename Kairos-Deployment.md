@@ -1,7 +1,7 @@
 # Kairos Deployment 
 
 Kairos follows a modular approche. It is composed of the following modules:
-* [VL.AlchemX](./AlchemX)
+* [VL.AlchemX](../AlchemX)
 * VL.LayerX
 * VL.Kairos.Runtime 
 * VL.Kairos
