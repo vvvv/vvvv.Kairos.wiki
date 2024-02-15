@@ -63,7 +63,10 @@ The step by step guide shows the complete publishing process. Id there are chang
 * Add a desciption
 * Run workflow
 
-
+### Step 6: Download an test the deployment
+* Wait for the updated VL.Kairos version
+* Open latest vvvv gamma preview and test VL.Kairos
+* Open some helppatches and check for error in the debug window
 
 
 
