@@ -2,10 +2,10 @@
 
 Kairos follows a modular approche. It is composed of the following modules:
 * [VL.AlchemX](../tree/main/VL.AlchemX)
-* VL.LayerX
-* VL.Kairos.Runtime 
-* VL.Kairos
-* VL.Touchy 
+* [VL.LayerX](../tree/main/VL.LayerX)
+* [VL.Kairos.Runtime](../tree/main/Kairos.Runtime) 
+* [VL.Kairos](../tree/main/VL.Kairos)
+* [VL.Touchy](../tree/main/VL.Touchy) 
 
 Every module lives in a separte folder in this repository. Every module is published as separate nuget. The depedendecis a shown in this graph.
 
